@@ -1,11 +1,2 @@
 date,ticker,sector,weight,cnn_score,cnn_rating,signal
-2026-12-10,AAPL,Tech,0.05,28.83,fear,INVEST
-2026-12-10,MSFT,Tech,0.05,28.83,fear,INVEST
-2026-12-10,ABBV,Healthcare,0.3,28.83,fear,INVEST
-2026-12-10,UNH,Healthcare,0.3,28.83,fear,INVEST
-2026-12-10,DUK,Utilities,0.05,28.83,fear,INVEST
-2026-12-10,AEP,Utilities,0.05,28.83,fear,INVEST
-2026-12-10,XOM,Commodities,0.05,28.83,fear,INVEST
-2026-12-10,SLB,Commodities,0.05,28.83,fear,INVEST
-2026-12-10,GS,Finance,0.05,28.83,fear,INVEST
-2026-12-10,BAC,Finance,0.05,28.83,fear,INVEST
+2026-12-11,CASH,N/A,1.0,24.09,extreme fear,HOLD CASH — Extreme Fear
