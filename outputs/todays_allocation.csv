@@ -1,11 +1,2 @@
 date,ticker,sector,weight,cnn_score,cnn_rating,signal
-2026-12-15,NVDA,Tech,0.3,25.94,fear,INVEST
-2026-12-15,MSFT,Tech,0.05,25.94,fear,INVEST
-2026-12-15,ABBV,Healthcare,0.05,25.94,fear,INVEST
-2026-12-15,JNJ,Healthcare,0.05,25.94,fear,INVEST
-2026-12-15,AEP,Utilities,0.05,25.94,fear,INVEST
-2026-12-15,NEE,Utilities,0.05,25.94,fear,INVEST
-2026-12-15,XOM,Commodities,0.05,25.94,fear,INVEST
-2026-12-15,CVX,Commodities,0.05,25.94,fear,INVEST
-2026-12-15,GS,Finance,0.3,25.94,fear,INVEST
-2026-12-15,BAC,Finance,0.05,25.94,fear,INVEST
+2026-12-16,CASH,N/A,1.0,22.06,extreme fear,HOLD CASH — Extreme Fear
